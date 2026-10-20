@@ -1,0 +1,16 @@
+Private property should be abolished
+Communist 10 Progressive 1
+Traditions weaken society
+Progressive 10 Liberal 2
+Religion should be taught in schools
+Religous 10 Liberal -1 Progressive -1
+Global unity is detrimental
+Globalist -7
+Peace, if possible is better than war
+Globalist 4 
+"The freer the markets the freer the people" is a good concept
+Communist -7 
+Some civil liberties must be curbed for counter-terrorism
+liberalism -4
+Religous institutions should be considered charities
+Religous 10
