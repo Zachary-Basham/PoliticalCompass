@@ -1,5 +1,5 @@
 Private property should be abolished
-Communist 10 Progressive 1
+Communist 13 Progressive 1
 Traditions weaken society
 Progressive 10 Liberal 2
 Religion should be taught in schools
@@ -13,4 +13,28 @@ Communist -7
 Some civil liberties must be curbed for counter-terrorism
 liberalism -4
 Religous institutions should be considered charities
-Religous 10
+Religous 7
+The government should provide basic human needs such as food
+Communist 10
+Religous ideals are outdated and don't have a place in society
+Religous -10
+Open borders would benifit my country
+Liberal 4 Globalist 6
+If economic globalization is inevitable it should serve humanity and not corporations
+Communist 7
+In a world where machines do most jobs the government should provide a universal basic income
+Communist 10
+Religous clothing should be allowed in public
+Liberal 5 Religous 1
+A millionaire tax would benifit society
+Communist 6
+Countries should be able to govern themselves without intervention from international autority
+Globalist -10 Liberal -2
+Supranational unions such as the European Union benifit the involved Countries
+Globalist 10
+Religion has no place in the government
+Religous -6 Liberal 5
+People should not be punished for peacful protests
+Liberal 8
+The death penalty should not be implemented even when people have not been wrongfully convicted
+Liberal 11

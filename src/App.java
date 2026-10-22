@@ -35,9 +35,9 @@ public class App {
         frame.setLayout(null);
         frame.setSize((int)screenWidth,(int)screenHeight);
 
-        question.setSize(500, 50);
+        question.setSize(900, 50);
         question.setHorizontalAlignment(SwingConstants.CENTER);
-        question.setLocation(frame.getWidth()/2-250,frame.getHeight()/2-70);
+        question.setLocation(frame.getWidth()/2-450,frame.getHeight()/2-70);
 
         slider.setSize(200, 20);
         slider.setLocation(frame.getWidth()/2-100,frame.getHeight()/2-10);
@@ -75,57 +75,29 @@ public class App {
                         type = lineScanner.next();
                         value = lineScanner.nextInt();
                         switch (type) {
-                            case "Communist" -> {
+                            case "Communist": {
                                 communist+=value*((double)slider.getValue()/50-1);
                                 communistPossible+=Math.abs(value);
                                 capitalistPossible+=Math.abs(value);
                             }
-                            case "Progressive" -> {
+                            case "Progressive" : {
                                 progressive+=value*((double)slider.getValue()/50-1);
                                 progressivePossible+=Math.abs(value);
                                 traditionalistPossible+=Math.abs(value);
                             }
-                            case "Globalist" -> {
+                            case "Globalist": {
                                 globalist+=value*((double)slider.getValue()/50-1); 
                                 globalistPossible+=Math.abs(value);
                                 nationalistPossible+=Math.abs(value);
                             }
-                            case "Liberal" -> {
+                            case "Liberal": {
                                 liberal+=value*((double)slider.getValue()/50-1);
                                 liberalPossible+=Math.abs(value);
                                 conservativePossible+=Math.abs(value);
                             }
-                            case "Religous" -> {
+                            case "Religous": {
                                 religous+=value*((double)slider.getValue()/50-1);
                                 religousPossible+=Math.abs(value);
-                                secularPossible+=Math.abs(value);
-                            }
-                        }
-                    }
-                }
-                try (Scanner lineScanner = new Scanner(scanner.nextLine())) {
-                    while (lineScanner.hasNext()) {
-                        type = lineScanner.next();
-                        value = lineScanner.nextInt();
-                        switch (type) {
-                            case "Capialist" -> {
-                                communist-=value*((double)slider.getValue()/50-1);
-                                capitalistPossible+=Math.abs(value);
-                            }
-                            case "Traditionalist" -> {
-                                progressive-=value*((double)slider.getValue()/50-1);
-                                traditionalistPossible+=Math.abs(value);
-                            }
-                            case "Globalist" -> {
-                                globalist-=value*((double)slider.getValue()/50-1); 
-                                nationalistPossible+=Math.abs(value);
-                            }
-                            case "Liberal" -> {
-                                liberal-=value*((double)slider.getValue()/50-1);
-                                conservativePossible+=Math.abs(value);
-                            }
-                            case "Religous" -> {
-                                religous-=value*((double)slider.getValue()/50-1);
                                 secularPossible+=Math.abs(value);
                             }
                         }
