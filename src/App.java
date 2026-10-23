@@ -13,11 +13,6 @@ public class App {
     static double progressive = 0;
     static double globalist = 0;
     static double communist = 0;
-    static double conservativePossible = 0;
-    static double secularPossible = 0;
-    static double traditionalistPossible = 0;
-    static double nationalistPossible = 0;
-    static double capitalistPossible = 0;
     static double liberalPossible = 0;
     static double religousPossible = 0;
     static double progressivePossible = 0;
@@ -28,7 +23,6 @@ public class App {
         JFrame frame = new JFrame();
         JSlider slider = new JSlider();
         JButton next = new JButton();
-        JButton back = new JButton();
         double screenWidth = Toolkit.getDefaultToolkit().getScreenSize().getWidth();
         double screenHeight = Toolkit.getDefaultToolkit().getScreenSize().getHeight();
 
@@ -42,16 +36,11 @@ public class App {
         slider.setSize(200, 20);
         slider.setLocation(frame.getWidth()/2-100,frame.getHeight()/2-10);
 
-        back.setSize(70,40);
-        back.setText("Back");
-        back.setLocation(frame.getWidth()/2-110,frame.getHeight()/2+20);
-
         next.setSize(70,40);
         next.setText("Next");
-        next.setLocation(frame.getWidth()/2+40,frame.getHeight()/2+20);
+        next.setLocation(frame.getWidth()/2-35,frame.getHeight()/2+20);
 
         frame.add(slider);
-        frame.add(back);
         frame.add(next);
         frame.add(question);
         frame.setVisible(true);
@@ -78,27 +67,27 @@ public class App {
                             case "Communist": {
                                 communist+=value*((double)slider.getValue()/50-1);
                                 communistPossible+=Math.abs(value);
-                                capitalistPossible+=Math.abs(value);
+                                break;
                             }
                             case "Progressive" : {
                                 progressive+=value*((double)slider.getValue()/50-1);
                                 progressivePossible+=Math.abs(value);
-                                traditionalistPossible+=Math.abs(value);
+                                break;
                             }
                             case "Globalist": {
                                 globalist+=value*((double)slider.getValue()/50-1); 
                                 globalistPossible+=Math.abs(value);
-                                nationalistPossible+=Math.abs(value);
+                                break;
                             }
                             case "Liberal": {
                                 liberal+=value*((double)slider.getValue()/50-1);
                                 liberalPossible+=Math.abs(value);
-                                conservativePossible+=Math.abs(value);
+                                break;
                             }
                             case "Religous": {
                                 religous+=value*((double)slider.getValue()/50-1);
                                 religousPossible+=Math.abs(value);
-                                secularPossible+=Math.abs(value);
+                                break;
                             }
                         }
                     }
@@ -107,11 +96,11 @@ public class App {
                 questionNumber++;
             }
             frame.setVisible(false);
-            System.out.println("Communism " + Math.round((communist+capitalistPossible)/(communistPossible+capitalistPossible)*100));
-            System.out.println("Religion " + Math.round((religous+secularPossible)/(religousPossible+secularPossible)*100));
-            System.out.println("Globalism " + Math.round((globalist+nationalistPossible)/(globalistPossible+nationalistPossible)*100));
-            System.out.println("Liberalism " + Math.round((liberal+conservativePossible)/(liberalPossible+conservativePossible)*100));
-            System.out.println("Progressive " + Math.round((progressive+traditionalistPossible)/(progressivePossible+traditionalistPossible)*100));
+            System.out.println("Communism " + Math.round((communist+communistPossible)/(communistPossible*2)*100));
+            System.out.println("Religion " + Math.round((religous+religousPossible)/(religousPossible*2)*100));
+            System.out.println("Globalism " + Math.round((globalist+globalistPossible)/(globalistPossible*2)*100));
+            System.out.println("Liberalism " + Math.round((liberal+liberalPossible)/(liberalPossible*2)*100));
+            System.out.println("Progressive " + Math.round((progressive+progressivePossible)/(progressivePossible*2)*100));
         }
         
     }

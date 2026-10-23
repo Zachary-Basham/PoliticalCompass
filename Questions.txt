@@ -1,4 +1,4 @@
-Private property should be abolished
+Land should not be a commodity to be bought and sold
 Communist 13 Progressive 1
 Traditions weaken society
 Progressive 10 Liberal 2
@@ -13,8 +13,8 @@ Communist -7
 Some civil liberties must be curbed for counter-terrorism
 liberalism -4
 Religous institutions should be considered charities
-Religous 7
-The government should provide basic human needs such as food
+Religous 7 
+The government should provide basic human needs such as food and water
 Communist 10
 Religous ideals are outdated and don't have a place in society
 Religous -10
@@ -38,3 +38,17 @@ People should not be punished for peacful protests
 Liberal 8
 The death penalty should not be implemented even when people have not been wrongfully convicted
 Liberal 11
+I feel like things were better before
+Progressive -9
+Private property should be abolished
+Communist 17
+Controlling inflation is more important than controlling unemployment
+Communist -4
+The rich are too highly taxed
+Communist -8
+We should abolish taxes
+Communist -16
+We should have to pay taxes to an international governing body
+Communist 6 Globalist 7
+Those with the ability to pay should have access to a higher quality of healthcare
+Communist -4 Liberal 4
