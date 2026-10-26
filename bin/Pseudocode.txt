@@ -1,0 +1,10 @@
+Zachary Basham
+Political Compass
+It tests your political stance.
+
+Sets up a frame with a next button a textbox and a slider.
+repeats for all the questions:
+    Sets text to question.
+    waits for next button to be pressed
+    adds the slider value times the value in questions to the set atribute
+at the end it prints out the percentage of what you could have gotten for each attribute
